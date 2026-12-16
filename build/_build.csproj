@@ -16,7 +16,7 @@
 	<ItemGroup>
 		<PackageReference Include="NuGet.Packaging" Version="8.0.1" />
 		<PackageReference Include="Nuke.Common" Version="10.1.0" />
-		<PackageReference Include="NukeBuildHelpers" Version="9.0.61" />
+		<PackageReference Include="NukeBuildHelpers" Version="9.0.62" />
 		<PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.1" />
 	</ItemGroup>
 
